@@ -1,0 +1,8 @@
+# FortiGate: send logs to the SIEM (CLI)
+config log syslogd setting
+    set status enable
+    set server 192.0.2.10
+    set port 514
+    set mode udp
+    set format default
+end
