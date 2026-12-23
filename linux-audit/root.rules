@@ -1,0 +1,5 @@
+# /etc/audit/rules.d/root.rules
+# Records every command run as root by a real (logged-in) user, e.g. through sudo.
+-a always,exit -F arch=b64 -S execve -F euid=0 -F auid>=1000 -F auid!=unset -k root_cmds
+# Query:
+#   ausearch -k root_cmds -i --start today
