@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "siem": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://<host>:8516/mcp",
+               "--header", "Authorization: Bearer siemmcp_xxxxxxxx"]
+    }
+  }
+}
